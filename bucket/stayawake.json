@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/bowhero22/StayAwake/releases/download/v1.0.1/StayAwake-1.0.1-windows-x64.zip",
-      "hash": "ed3d526a61214550736e47a20995ad77b8ac2abc766ed7e5fcb3505557ba4331"
+      "hash": "4fbde50223a655fae7df28b14b9e43896c1e79e0908923783330eabf6ed1a0ab"
     }
   },
   "bin": "StayAwake.exe",
